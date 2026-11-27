@@ -1,0 +1,9 @@
+# cópia de segurança local da versão antiga (o histórico do git já guarda tudo)
+_backup_original/
+
+# sistema / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+node_modules/

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chácara Conquista - Diárias e fins de semana com piscina, churrasqueira e muita tranquilidade.">
+    <meta name="theme-color" content="#13271a">
+    <title>Chácara Conquista | Sua fuga perfeita no campo</title>
+
+    <script>document.documentElement.classList.add("js");</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,300,0,0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="preload" as="image" href="image/fotos/hero-noite.jpg" media="(min-width: 768px)">
+    <link rel="preload" as="image" href="image/fotos/hero-entardecer.jpg" media="(max-width: 767px)">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- INTRO -->
+    <div class="intro" aria-hidden="true">
+        <div class="intro-texto"><span>Chácara</span> <em>Conquista</em></div>
+    </div>
+
+    <div class="progresso" aria-hidden="true"></div>
+    <div class="cursor" aria-hidden="true"><span class="cursor-label">Ver</span></div>
+
+
+    <!-- NAVBAR -->
+    <header class="nav">
+        <div class="nav-inner">
+            <a href="#inicio" class="logo">Chácara <em>Conquista</em></a>
+
+            <nav class="nav-links" aria-label="Menu principal">
+                <a href="#fotos">Fotos</a>
+                <a href="#estrutura">Estrutura</a>
+                <a href="#precos">Preços</a>
+                <a href="#reserva">Localização</a>
+            </nav>
+
+            <a href="#reserva" class="nav-cta magnetic">Reservar</a>
+
+            <button class="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menuMobile">
+                <span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="menu" id="menuMobile" aria-hidden="true">
+        <nav class="menu-links" aria-label="Menu mobile">
+            <a href="#fotos"><small>01</small>Fotos</a>
+            <a href="#estrutura"><small>02</small>Estrutura</a>
+            <a href="#precos"><small>03</small>Preços</a>
+            <a href="#reserva"><small>04</small>Reservar</a>
+        </nav>
+        <a href="https://wa.me/5518996197282" target="_blank" rel="noopener noreferrer" class="menu-whats">
+            <i class="fa-brands fa-whatsapp"></i> Falar pelo WhatsApp
+        </a>
+    </div>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="inicio">
+            <div class="hero-media">
+                <picture>
+                    <source media="(min-width: 768px)" srcset="image/fotos/hero-noite.jpg">
+                    <img src="image/fotos/hero-entardecer.jpg" alt="Chácara Conquista com piscinas e área gourmet iluminadas" fetchpriority="high">
+                </picture>
+            </div>
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-inner">
+                <div class="status hero-fade" style="--d: .1s">
+                    <span class="pulse"></span> Reservas abertas
+                </div>
+
+                <h1 class="split">Sua fuga <em>perfeita</em> no campo</h1>
+
+                <div class="hero-base hero-fade" style="--d: .6s">
+                    <a href="#reserva" class="btn btn-claro magnetic">
+                        Reservar
+                        <span class="material-symbols-outlined">arrow_outward</span>
+                    </a>
+                    <p class="hero-nota"><span>★ 4.9</span> nota de 47 hóspedes</p>
+                </div>
+            </div>
+
+            <a href="#fotos" class="rolar hero-fade" style="--d: .9s" aria-label="Rolar para baixo"><i></i></a>
+        </section>
+
+
+        <!-- FOTOS -->
+        <section class="secao" id="fotos">
+            <div class="container">
+                <div class="cabecalho reveal">
+                    <h2>Conheça a <em>chácara</em></h2>
+                </div>
+
+                <div class="galeria" data-stagger>
+                    <button class="g-item reveal" data-index="0" aria-label="Ampliar: piscina"><img src="image/fotos/piscina-dia.jpg" alt="Piscina com área coberta ao fundo" loading="lazy"></button>
+                    <button class="g-item reveal" data-index="1" aria-label="Ampliar: rede"><img src="image/fotos/rede-detalhe.jpg" alt="Rede à sombra das árvores" loading="lazy"></button>
+                    <button class="g-item reveal" data-index="2" aria-label="Ampliar: caminho"><img src="image/fotos/caminho.jpg" alt="Caminho gramado sob céu de nuvens" loading="lazy"></button>
+                    <button class="g-item reveal" data-index="3" aria-label="Ampliar: mesa rústica"><img src="image/fotos/mesa-rustica.jpg" alt="Mesa rústica de madeira e vidro" loading="lazy"></button>
+                    <button class="g-item reveal" data-index="4" aria-label="Ampliar: campo de futebol"><img src="image/fotos/campo.jpg" alt="Campo de futebol gramado" loading="lazy"></button>
+                    <button class="g-item reveal" data-index="5" aria-label="Ver todas as fotos">
+                        <img src="image/fotos/entrada.jpg" alt="Entrada da casa com geladeira e plantas" loading="lazy">
+                        <span class="g-mais">+14 fotos</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ESTRUTURA -->
+        <section class="secao estrutura" id="estrutura">
+            <div class="container">
+                <div class="cabecalho reveal">
+                    <h2>Tudo para <em>aproveitar</em></h2>
+                </div>
+
+                <div class="paineis reveal">
+                    <button class="painel ativo" type="button" aria-expanded="true">
+                        <img src="image/fotos/piscinas-noite.jpg" alt="Piscinas adulto e infantil iluminadas à noite" loading="lazy">
+                        <span class="painel-num">01</span>
+                        <span class="painel-texto">
+                            <strong>Piscinas</strong>
+                            <span>Adulto e infantil, com cascata e escorregador</span>
+                        </span>
+                    </button>
+                    <button class="painel" type="button" aria-expanded="false">
+                        <img src="image/fotos/churrasqueira.jpg" alt="Churrasqueira com pia e bancada" loading="lazy">
+                        <span class="painel-num">02</span>
+                        <span class="painel-texto">
+                            <strong>Churrasqueira</strong>
+                            <span>Área gourmet com cozinha externa e freezer</span>
+                        </span>
+                    </button>
+                    <button class="painel" type="button" aria-expanded="false">
+                        <img src="image/fotos/sinuca.jpg" alt="Mesa de sinuca de frente para a piscina" loading="lazy">
+                        <span class="painel-num">03</span>
+                        <span class="painel-texto">
+                            <strong>Sinuca e lazer</strong>
+                            <span>Sinuca, campo de futebol e brinquedos</span>
+                        </span>
+                    </button>
+                    <button class="painel" type="button" aria-expanded="false">
+                        <img src="image/fotos/sala.jpg" alt="Sala com sofá e mesa de jantar" loading="lazy">
+                        <span class="painel-num">04</span>
+                        <span class="painel-texto">
+                            <strong>Casa completa</strong>
+                            <span>Sala, cozinha equipada e 3 banheiros</span>
+                        </span>
+                    </button>
+                    <button class="painel" type="button" aria-expanded="false">
+                        <img src="image/fotos/suite.jpg" alt="Suíte com cama de casal e ar-condicionado" loading="lazy">
+                        <span class="painel-num">05</span>
+                        <span class="painel-texto">
+                            <strong>2 quartos</strong>
+                            <span>Suíte com ar-condicionado e ventilador de teto</span>
+                        </span>
+                    </button>
+                </div>
+
+                <p class="extras reveal">
+                    <span>Wi-Fi</span><span>Estacionamento</span><span>Pernoite</span><span>Mesas para grupos</span>
+                </p>
+            </div>
+        </section>
+
+
+        <!-- PREÇOS -->
+        <section class="secao precos" id="precos">
+            <div class="container precos-grid">
+
+                <div class="destaque reveal">
+                    <span class="selo">Melhor custo-benefício</span>
+                    <p class="destaque-tipo">Sexta + Sábado + Domingo</p>
+                    <div class="preco"><small>R$</small><strong>1.200</strong></div>
+                    <p class="parcela">ou 2x de R$ 600</p>
+                    <p class="destaque-texto">3 dias pelo valor de apenas <strong>2 diárias e meia</strong>.</p>
+                    <p class="destaque-obs">Sem ar-condicionado e sem gás</p>
+                    <a href="#reserva" class="btn btn-ouro magnetic">
+                        Quero esse
+                        <span class="material-symbols-outlined">arrow_forward</span>
+                    </a>
+                </div>
+
+                <div class="tabela reveal">
+                    <h2>Nossos <em>preços</em></h2>
+
+                    <div class="grupo">
+                        <h3>Fim de semana <small>sábado + domingo</small></h3>
+                        <div class="linha"><span>Com ar-condicionado e gás</span><i></i><strong>R$ 950</strong></div>
+                        <div class="linha"><span>Sem ar-condicionado e sem gás</span><i></i><strong>R$ 800</strong></div>
+                    </div>
+
+                    <div class="grupo">
+                        <h3>Diárias</h3>
+                        <div class="linha"><span>Segunda a sexta</span><i></i><strong>R$ 400</strong></div>
+                        <div class="linha"><span>Sábado, domingo e feriados</span><i></i><strong>R$ 500</strong></div>
+                    </div>
+
+                    <p class="aviso">
+                        <span class="material-symbols-outlined">local_fire_department</span>
+                        Gás opcional: <strong>R$ 60</strong>, quando não estiver incluso no pacote ou se você não levar o próprio botijão.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- RESERVA + LOCALIZAÇÃO -->
+        <section class="secao reserva" id="reserva">
+            <div class="container">
+                <div class="cabecalho reveal">
+                    <h2>Faça sua <em>reserva</em></h2>
+                </div>
+
+                <div class="reserva-grid">
+                    <form id="formReserva" class="form reveal" novalidate>
+                        <div class="campos">
+                            <label class="campo">
+                                <span>Check-in</span>
+                                <input type="date" id="checkin" required>
+                            </label>
+                            <label class="campo">
+                                <span>Check-out</span>
+                                <input type="date" id="checkout" required>
+                            </label>
+                            <label class="campo">
+                                <span>Adultos</span>
+                                <select id="adultos">
+                                    <option value="1">1 adulto</option>
+                                    <option value="2" selected>2 adultos</option>
+                                    <option value="3">3 adultos</option>
+                                    <option value="4">4 adultos</option>
+                                </select>
+                            </label>
+                            <label class="campo">
+                                <span>Crianças</span>
+                                <select id="criancas">
+                                    <option value="0" selected>Nenhuma</option>
+                                    <option value="1">1 criança</option>
+                                    <option value="2">2 crianças</option>
+                                    <option value="3">3 crianças</option>
+                                </select>
+                            </label>
+                        </div>
+
+                        <p class="form-msg" role="status" aria-live="polite"></p>
+
+                        <button type="submit" class="btn btn-ouro">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            Enviar pelo WhatsApp
+                        </button>
+                    </form>
+
+                    <div class="mapa reveal">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1848.3303990555498!2d-51.355343290102965!3d-22.100767497843844!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9493f5160ffbfc0d%3A0x4249f222a306bdde!2sch%C3%A1cara%20conquista!5e0!3m2!1spt-BR!2sbr!4v1786128839683!5m2!1spt-BR!2sbr"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            title="Localização da Chácara Conquista">
+                        </iframe>
+                        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=-22.100767,-51.355343" target="_blank" rel="noopener noreferrer" class="como-chegar magnetic">
+                            <span class="material-symbols-outlined">near_me</span>
+                            Como chegar
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+        <div class="container">
+            <a href="#inicio" class="rodape-marca" aria-label="Voltar ao topo">Conquista</a>
+
+            <div class="rodape-base">
+                <span>© 2026 Chácara Conquista</span>
+                <div class="redes">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://wa.me/5518996197282" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <a href="https://wa.me/5518996197282" target="_blank" rel="noopener noreferrer" class="whats-flutuante" aria-label="Falar pelo WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" aria-hidden="true" role="dialog" aria-label="Galeria de fotos">
+        <button class="lb-fechar" type="button" aria-label="Fechar"><span class="material-symbols-outlined">close</span></button>
+        <button class="lb-nav lb-prev" type="button" aria-label="Foto anterior"><span class="material-symbols-outlined">arrow_back</span></button>
+        <figure class="lb-figura"><img alt=""></figure>
+        <button class="lb-nav lb-next" type="button" aria-label="Próxima foto"><span class="material-symbols-outlined">arrow_forward</span></button>
+        <span class="lb-contador">1 / 16</span>
+    </div>
+
+
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script src="Script.js"></script>
+</body>
+</html>
